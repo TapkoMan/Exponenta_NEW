@@ -1,0 +1,10 @@
+C:\Users\Roman\source\repos\balls\balls\x64\Debug\balls.vcxproj.AssemblyReference.cache
+C:\Users\Roman\source\repos\balls\balls\x64\Debug\balls.vcxproj.GenerateResource.cache
+C:\Users\Roman\source\repos\balls\balls\x64\Debug\balls.FFirst.resources
+C:\Users\ADMIN\Desktop\ВСЕ СО СТАНКА\Структурка лабы\MyFirstPrgram-main\x64\Debug\balls.vcxproj.AssemblyReference.cache
+C:\Users\ADMIN\Desktop\ВСЕ СО СТАНКА\Структурка лабы\MyFirstPrgram-main\x64\Debug\balls.FFirst.resources
+C:\Users\ADMIN\Desktop\ВСЕ СО СТАНКА\Структурка лабы\MyFirstPrgram-main\x64\Debug\balls.vcxproj.GenerateResource.cache
+C:\Users\student\Desktop\Exponenta-main\ExpLab\x64\Debug\balls.vcxproj.AssemblyReference.cache
+C:\Users\student\Desktop\Exponenta-main\ExpLab\x64\Debug\balls.FFirst.resources
+C:\Users\student\Desktop\Exponenta-main\ExpLab\x64\Debug\balls.vcxproj.GenerateResource.cache
+C:\Users\student\Desktop\Exponenta-main\ExpLab\x64\Debug\FFirst.exe
